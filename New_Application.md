@@ -46,9 +46,11 @@ The developed code is intended for use on **version 3** of the Temi robot.
 
 ### Troubleshooting
 If you encounter issues when running the application, follow these steps:
-![new_application4](https://github.com/user-attachments/assets/e78f0ffb-e737-410e-b11b-50a8a2445892)
 
 #### Common Error: API Level Mismatch
+
+![new_application4](https://github.com/user-attachments/assets/e78f0ffb-e737-410e-b11b-50a8a2445892)
+
 1. **Open the Project Files**  
 
    - Click the **project icon** (a file icon) near the top left to expand the project files.
