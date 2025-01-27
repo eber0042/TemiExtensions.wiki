@@ -60,7 +60,8 @@ buildscript {
 }
 ```
 
-##Step 3: Add New Files
+## Step 3: Add New Files
+
 Three new files need to be added: `MainApplication`, `MainViewModel.kt`, and `RobotController.kt`.
 
 Go to the project icon on the top left corner (should look like a file) and select it. Expand `app -> kotlin+java -> com.temi.demotemi`. This is where the new application will be added.
@@ -69,7 +70,7 @@ A new window will pop up. Select the second option, "File", and name the applica
 Repeat the last two steps, but name the file `RobotController`.
 For the last application, repeat the same steps, but select "Class" and name the application `MainApplication`.
 
-##Step 4: `Edit AndroidManifest.xml`
+## Step 4: `Edit AndroidManifest.xml`
 Go to the project icon and follow this path: `app -> manifests -> AndroidManifest.xml`. The manifest is important to your application and is where you will add permissions. However, for now, we will focus on the required sections of code.
 
 Replace the code in the manifest with the following:
@@ -107,7 +108,8 @@ Replace the code in the manifest with the following:
 </manifest>
 ```
 
-##Step 5: Add Code to `RobotController.kt`
+## Step 5: Add Code to `RobotController.kt`
+
 Replace the code in `RobotController.kt` with the following:
 ```kotlin
 package com.temi.demotemi
@@ -138,7 +140,8 @@ class RobotController : OnRobotReadyListener {
 }
 ```
 
-##Step 6: Add Code to `MainViewModel.kt`
+## Step 6: Add Code to `MainViewModel.kt`
+
 Replace the code in `MainViewModel.kt` with the following:
 ```kotlin
 package com.temi.demotemi
@@ -160,7 +163,8 @@ class MainViewModel @Inject constructor(
 }
 ```
 
-##Step 7: Add Code to `MainApplication.java`
+## Step 7: Add Code to `MainApplication.java`
+
 Replace the code in `MainApplication.java` with the following:
 ```kotlin
 package com.temi.demotemi
@@ -171,7 +175,9 @@ import dagger.hilt.android.HiltAndroidApp
 @HiltAndroidApp
 class MainApplication : Application()
 ```
-##Step 8: Add Code to MainActivity.kt
+
+## Step 8: Add Code to MainActivity.kt
+
 Finally, replace the code in MainActivity.kt with the following:
 ```kotlin
 package com.temi.demotemi
@@ -263,5 +269,6 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
     Text("Hello Android")
 }
 ```
+
 With these changes, you should now have a properly structured Temi SDK application.
 
