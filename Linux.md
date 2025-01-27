@@ -1,1 +1,18 @@
-f
+# Windows: Download and Install Android Studio
+
+## Download Android Studio
+
+1. Open any web browser and navigate to the [Android Studio download page](https://developer.android.com/studio).
+   - This is the Android Developers website, where you can download Android Studio. The page automatically detects your operating system.
+   
+2. Click **Download Android Studio**. The Terms and Conditions page with the Android Studio License Agreement opens.
+
+3. Read the License Agreement.
+
+4. At the bottom of the page, if you agree with the terms and conditions, select the **I have read and agree with the above terms and conditions** checkbox.
+
+5. Click **Download Android Studio** to start the download.
+
+6. When prompted, save the file to a location where you can easily locate it, such as the Downloads folder.
+
+7. Wait for the download to complete. This may take a while and may be a good moment to enjoy some tea!
