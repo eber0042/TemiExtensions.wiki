@@ -67,7 +67,7 @@ This ensures UI elements respect the reading direction of the language.
 To enhance your understanding on developing on Android Studio, visit:  
 [Android Studio Training Courses](https://developer.android.com/courses/)  
 
-### Suggested Course:
+### Suggested Course
 - **Android Basics with Compose**:  
   Learn the fundamentals of making applications in Android Studio.
 
