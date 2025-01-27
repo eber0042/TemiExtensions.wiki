@@ -7,7 +7,7 @@ Setting up Android Studio
 - [Getting Android Studio (Linux)](Linux)
 
 Setting up ADB
-- [Set up Android Debug Bridge (ADB)](ADB)
+- [Set up Android Debug Bridge (ADB) (Windows)](ADB)
 
 Creating your first Application
 
