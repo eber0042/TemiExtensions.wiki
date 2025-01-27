@@ -1,5 +1,4 @@
 
-![Image of Nanyang Polytechnic Logo](https://raw.githubusercontent.com/eber0042/TemiExtensions/refs/heads/main/resources/images/doc_images/nyp_logo.png "Nanyang Polytechnic Logo")
 ![nyp_logo](https://github.com/user-attachments/assets/d9a2b017-0e98-4f9a-b097-9cbccb02a844)
 
 
