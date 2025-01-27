@@ -3,7 +3,10 @@
 
 # Introduction
 
-Welcome to the comprehensive handbook for setting up your development station to program and develop applications for the Temi robot. This handbook aims to provide you with the essential tools and knowledge needed to successfully connect your PC to Temi. With this, we will guide you into creating your first basic application and teach you the core concepts needed for using the Temi SDK. **NEED TO ADD MORE INFORMATION FOR THE DOC HERE
+Welcome to the comprehensive handbook for setting up your development station to program and develop applications for the Temi robot. This handbook aims to provide you with the essential tools and knowledge needed to successfully connect your PC to Temi. With this, we will guide you into creating your first basic application and teach you the core concepts needed for using the [Robotemi SDK](https://github.com/robotemi/sdk). 
+
+**NEED TO ADD MORE INFORMATION FOR THE DOC HERE
+
 
 To effectively understand this guide, it is recommended to have some computer literacy skills as well as a basic understanding of code. While a background in coding is not necessary, the more knowledge you have, the better.
 
