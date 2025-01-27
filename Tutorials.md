@@ -1,3 +1,4 @@
 - [Robotemi SDK](https://github.com/robotemi/sdk)
 - [Android Studio Developing First App](https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app#0)
 - [Android Studio Instillation](https://developer.android.com/codelabs/basic-android-kotlin-compose-install-android-studio#1)
+- [Setting Up Debug Bridge](https://www.xda-developers.com/install-adb-windows-macos-linux/)
