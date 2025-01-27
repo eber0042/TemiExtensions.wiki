@@ -1,4 +1,4 @@
-# Windows: Download and Install Android Studio
+# macOS: Download and Install Android Studio
 
 ## Download Android Studio
 
