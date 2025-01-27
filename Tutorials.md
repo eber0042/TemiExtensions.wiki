@@ -1,1 +1,2 @@
--https://developer.android.com/codelabs/basic-android-kotlin-compose-install-android-studio#1
+- https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app#0
+- https://developer.android.com/codelabs/basic-android-kotlin-compose-install-android-studio#1
