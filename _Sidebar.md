@@ -1,2 +1,2 @@
 General
-- [Home](Home.md)
+- [Home](Home)
