@@ -288,5 +288,5 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
 }
 ```
 
-With these changes, you should now have a properly structured Temi SDK application.
+With these changes, you should now have a properly structured Temi SDK application. To test the application, run it and if everything is set up correctly you should see a white screen with "Hello Android" at the top left corner.
 
