@@ -31,9 +31,12 @@ Note that [this link](https://www.xda-developers.com/install-adb-windows-macos-l
     ```
     (Replace `###.###.#.#` with the IP address shown on the Temi Robot in green text.)
 
-![adb_1](https://github.com/user-attachments/assets/31c94b27-ee66-48a2-b91b-69ad018c6650)
+![adb_1](https://github.com/user-attachments/assets/bfb92e38-31dd-42fe-86c5-5353a66ee2c3)
+
 
 12. Check the terminal for a confirmation message indicating a successful connection.
-![adb_2](https://github.com/user-attachments/assets/8726b834-1fb5-4ce3-9b5b-67228bbeb11d)
+
+![adb_2](https://github.com/user-attachments/assets/f466eb1a-0447-48e0-ad83-c8dcfc5e93ce)
+
 
 13. The Temi Robot should now appear in the **Device Manager** of Android Studio. At this point, you should be ready to download your application onto Temi.
