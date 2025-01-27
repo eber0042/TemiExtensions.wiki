@@ -1,6 +1,6 @@
 # How to set up Android Debug Bridge (ADB) on Microsoft Windows
 
-Note that [this link](https://www.xda-developers.com/install-adb-windows-macos-linux/) provides the original instructions for this section.
+Note that [this link](https://www.xda-developers.com/install-adb-windows-macos-linux/) provides the original instructions for this section. The files needed can be found [here](https://github.com/eber0042/TemiExtensions/tree/main/platform-tools).
 
 1. Ensure the PC and Temi Robot are on the same network.
 
