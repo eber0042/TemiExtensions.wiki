@@ -59,9 +59,5 @@ All development for Temi is done on Android by creating an Android application a
 - Temi V3's tablet is running on Android 11 (SDK level 30).
 Always use the **Sample app** as a reference.
 
----
-
-### Figure 3: Temi Robots from Nanyang Polytechnic (NYP)
-
 ![v2_v3_compare](https://github.com/user-attachments/assets/4c4fc730-0553-4f68-8726-910d9d131c6c "Left image: Temi V2, Right image: Temi V3")
 
