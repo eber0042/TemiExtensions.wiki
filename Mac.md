@@ -16,3 +16,9 @@
 6. When prompted, save the file to a location where you can easily locate it, such as the Downloads folder.
 
 7. Wait for the download to complete. This may take a while and may be a good moment to enjoy some tea!
+
+---
+
+### Figure 3: Temi Robots from Nanyang Polytechnic (NYP)
+
+![v2_v3_compare](https://github.com/user-attachments/assets/4c4fc730-0553-4f68-8726-910d9d131c6c "Left image: Temi V2, Right image: Temi V3")
