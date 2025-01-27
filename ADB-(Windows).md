@@ -29,14 +29,25 @@ Note that [this link](https://www.xda-developers.com/install-adb-windows-macos-l
     ```sh
     ./adb connect ###.###.#.# 
     ```
-    (Replace `###.###.#.#` with the IP address shown on the Temi Robot in green text.)
+(Replace `###.###.#.#` with the IP address shown on the Temi Robot.  
+    To find the IP address:  
+    - Go to **Settings** -> **Developer Tools** -> **ADB Connection to Temi**.  
+    - The IP address is displayed in green text on this page.  
+    **Notes:**  
+    - Ensure that the port on the Temi is open, which can be checked on the same page as the IP address.  
+    - Verify that the Temi Robot and the PC being used to start ADB are on the same Wi-Fi network.)
+
 
 ![adb_1](https://github.com/user-attachments/assets/bfb92e38-31dd-42fe-86c5-5353a66ee2c3)
 
 
-12. Check the terminal for a confirmation message indicating a successful connection.
+12. Check the terminal for a confirmation message indicating a successful connection. If there are any issues and the Temi does not connect, check to see if both the PC and Temi are on the same Wifi network and the port is open on Temi.
 
 ![adb_2](https://github.com/user-attachments/assets/f466eb1a-0447-48e0-ad83-c8dcfc5e93ce)
 
+**Troubleshooting:**
+- If there are any issues and the Temi does not connect:  
+  - Check to see if both the PC and Temi are on the same Wi-Fi network.  
+  - Confirm that the port is open on the Temi.
 
 13. The Temi Robot should now appear in the **Device Manager** of Android Studio. At this point, you should be ready to download your application onto Temi.
