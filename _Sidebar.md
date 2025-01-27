@@ -11,6 +11,7 @@ Setting up ADB
 
 Creating your first Application
 - [Creating a new application](New_Application)
+- [Formatting a Application](Format_Application)
 
 
 Sources
