@@ -32,8 +32,6 @@ The developed code is intended for use on **version 3** of the Temi robot.
      - Switch to a non-school network and sync the files.  
      - Once the files have synced, you can return to the school network.
 
-![new_application2](https://github.com/user-attachments/assets/b668dcf9-8a44-4229-8b16-8065d4a1e6b7)
-
 ---
 
 ### Testing Your Application
