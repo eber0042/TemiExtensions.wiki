@@ -6,7 +6,7 @@ At this point, your application contains the view but lacks the viewmodel and mo
 
 ## Step 1: Update `build.gradle.kts (Module: app)`
 
-Open up the `build.gradle.kts` (Module :app), and within the plugins section and dependencies, add the following. This will allow a method for transferring data between the model and the viewmodel as well as implement the Temi SDK. At this point, the Gradle sync will not work — we need to add more dependencies within the application before this.
+Open up the `build.gradle.kts (Module :app)`, and within the plugins section and dependencies, add the following. This will allow a method for transferring data between the model and the viewmodel as well as implement the Temi SDK. At this point, the Gradle sync will not work — we need to add more dependencies within the application before this.
 
 ```gradle
 // For plugins
@@ -39,7 +39,7 @@ kapt("com.google.dagger:hilt-android-compiler:2.51.1")
 
 ## Step 2: Update `build.gradle.kts (Project: Demo_Temi)`
 
-Next, open up the `build.gradle.kts (Project: Demo_Temi)`, located above the module build.gradle. Replace all the code in it with the following. It will not be possible to sync the Gradle yet, but we will sync it now:
+Next, open up the `build.gradle.kts (Project: Demo_Temi)`, located above the module build.gradle. Replace all the code in it with the following. It will now be possible to sync the Gradle.
 
 ```gradle
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
@@ -65,13 +65,31 @@ buildscript {
 Three new files need to be added: `MainApplication`, `MainViewModel.kt`, and `RobotController.kt`.
 
 Go to the project icon on the top left corner (should look like a file) and select it. Expand `app -> kotlin+java -> com.temi.demotemi`. This is where the new application will be added.
+
+![format](https://github.com/user-attachments/assets/8dd76485-0760-45f6-a562-597525390627)
+
 In the directory with `MainActivity`, right-click and select "New" at the top of the context menu, then select "Kotlin Class/File" in the new context window.
+
+![format1](https://github.com/user-attachments/assets/23b044ad-4896-4c68-8db6-67848481a3c6)
+
 A new window will pop up. Select the second option, "File", and name the application `MainViewModel`. Press enter to confirm.
+
+![format2](https://github.com/user-attachments/assets/4ea363ea-b24d-4b23-9f91-23efe3c59d9d)
+
 Repeat the last two steps, but name the file `RobotController`.
+
+![format3](https://github.com/user-attachments/assets/b6d05e2d-ae2c-4cb4-99fc-608a7898e3c6)
+
 For the last application, repeat the same steps, but select "Class" and name the application `MainApplication`.
 
+![format4](https://github.com/user-attachments/assets/308d16fe-1037-4568-adb2-8388a94ca353)
+
+
 ## Step 4: `Edit AndroidManifest.xml`
-Go to the project icon and follow this path: `app -> manifests -> AndroidManifest.xml`. The manifest is important to your application and is where you will add permissions. However, for now, we will focus on the required sections of code.
+Go to the project icon and follow this path: `app -> manifests -> AndroidManifest.xml`. 
+![format5](https://github.com/user-attachments/assets/8b03b63c-8c3e-4789-88f8-995c1de08fb9)
+
+The manifest is important to your application and is where you will add permissions. However, for now, we will focus on the required sections of code.
 
 Replace the code in the manifest with the following:
 
