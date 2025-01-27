@@ -1,2 +1,73 @@
 
-![Alt text](resources/images/doc_images/temi_image.png)
+![Image of Nanyang Polytechnic Logo](https://raw.githubusercontent.com/eber0042/TemiExtensions/refs/heads/main/resources/images/doc_images/nyp_logo.png "Nanyang Polytechnic Logo")
+
+# Introduction
+
+Welcome to the comprehensive handbook for setting up your development station to program and develop applications for the Temi robot. This handbook aims to provide you with the essential tools and knowledge needed to successfully connect your PC to Temi. With this, we will guide you into creating your first basic application and teach you the core concepts needed for using the Temi SDK. **NEED TO ADD MORE INFORMATION FOR THE DOC HERE
+
+To effectively understand this guide, it is recommended to have some computer literacy skills as well as a basic understanding of code. While a background in coding is not necessary, the more knowledge you have, the better.
+
+---
+
+## Programming Languages and Prerequisites
+
+This handbook utilizes two programming languages: **Java** and **Kotlin**. To get started, there are a few prerequisites:  
+- **PC**: The required software packages can only be installed on this platform.  
+- **Software**: 
+  - Install **Android Studio**.
+  - Install a platforming tool to set up daemons for connecting your PC to the Temi robot.
+
+Detailed installation instructions for each software package will be provided in subsequent sections. Additionally, recommended resources and tutorials are included to reinforce your understanding.
+
+## Key Terms and Concepts
+
+### Composables in Android Studio  
+A **composable** defines a function that generates a User Interface (UI) element, such as buttons or text displays.
+
+### UI Orientation Terms  
+- **Start**:  
+  - In a left-to-right layout (e.g., English), start refers to the **left side**.  
+  - In a right-to-left layout (e.g., Arabic), start refers to the **right side**.
+
+- **End**:  
+  - In a left-to-right layout, end refers to the **right side**.  
+  - In a right-to-left layout, end refers to the **left side**.
+
+This ensures UI elements respect the reading direction of the language.
+
+### Key Definitions  
+
+1. **Parameter**:  
+   A variable passed into a function to allow the function to accept input.  
+   Example: A function that displays a greeting can use a name parameter to customize the text shown.
+
+2. **Property**:  
+   Represents a characteristic or attribute of an object or class (e.g., color or size of UI elements).
+
+3. **Parent Container**:  
+   A layout element that holds other UI elements (its children).  
+   Example: A `Column` can act as a parent container for multiple text and button elements.
+
+4. **Local**:  
+   A variable or value that exists within a specific scope, providing context for composables.
+
+5. **Class**:  
+   A blueprint for creating objects, defining their properties and behaviors.
+
+6. **Object**:  
+   A specific instance of a class, representing an entity with defined attributes.
+
+---
+
+## Recommended Learning Resources
+
+To enhance your understanding on developing on Android Studio, visit:  
+[Android Studio Training Courses](https://developer.android.com/courses/)  
+
+### Suggested Course:
+- **Android Basics with Compose**:  
+  Learn the fundamentals of making applications in Android Studio.
+
+---
+
+With this handbook in hand, you are now equipped to embark on your journey of developing applications for the Temi robot!
