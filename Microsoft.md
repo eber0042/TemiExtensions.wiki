@@ -50,6 +50,23 @@
     - The **Welcome to Android Studio** window displays, and you're ready to start creating apps!
 ![setup_android_icon_4](https://github.com/user-attachments/assets/a0c8c072-2bfd-4f3f-bf76-f40e7e72bc12)
 
+## Install Android Studio on macOS
+
+1. Open the folder where you downloaded and saved the Android Studio installation file.
+
+2. Double-click the downloaded file. The following dialog displays:
+
+3. Drag the **Android Studio** icon to the **Applications** folder.
+
+4. In the **Applications** folder, double-click the **Android Studio** icon to launch the Android Studio Setup Wizard.
+
+5. If you see a warning about installing or running a file downloaded from the Internet, accept the installation.
+
+6. Follow the Android Studio Setup Wizard and accept the default settings for all steps.
+   - During the installation, the setup wizard downloads and installs additional components and tools needed for Android app development. This may take some time, depending on your internet speed. So, you could go refill your tea cup!
+
+7. When the installation completes, Android Studio starts automatically.
+   - The **Welcome to Android Studio** window opens, and you're ready to start creating apps!
 ---
 
 ### **NOTE**
