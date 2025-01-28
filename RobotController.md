@@ -149,3 +149,136 @@ When you run the application, Temi will first say "Hello" and then "Bye". Keep i
 
 In the final version of the `RobotController`, most listeners have already been implemented. While there are still a few that could be added, the existing ones are more than sufficient for building nearly any application you need for Temi.
 
+## Final Code
+
+### Final ViewModel Code
+
+```kotlin
+package com.temi.demotemi
+
+import android.content.Context
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dagger.hilt.android.lifecycle.HiltViewModel
+import dagger.hilt.android.qualifiers.ApplicationContext
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.launch
+import javax.inject.Inject
+
+// This is used to record all screens that are currently present in the app
+enum class Screen() {
+    Home,
+    Play_music
+}
+
+@HiltViewModel
+class MainViewModel @Inject constructor(
+    private val robot: RobotController,
+    @ApplicationContext private val context: Context,
+) : ViewModel() {
+
+    private val themeMusic = AudioPlayer(context, SoundManager.THEME_MUSIC.mediaResId)
+
+    //-----------------------------------VIEW
+    private val _currentScreen = MutableStateFlow(Screen.Home)
+    val currentScreen: StateFlow<Screen> = _currentScreen
+
+    public fun setCurrentScreen(currentScreen: Screen){
+        _currentScreen.value = currentScreen
+    }
+    //-----------------------------------
+
+    public fun playThemeMusic(){
+        themeMusic.play()
+    }
+
+    init{
+        viewModelScope.launch {
+            robot.isReady.collect() { ready ->
+                if (ready) {
+                    robot.speak("Hello")
+                    robot.speak("Bye")
+                }
+            }
+        }
+    }
+}
+```
+
+### Final Model Code
+
+```kotlin
+package com.temi.demotemi
+
+import com.robotemi.sdk.Robot
+import com.robotemi.sdk.TtsRequest
+import com.robotemi.sdk.listeners.OnRobotReadyListener
+import dagger.Module
+import dagger.Provides
+import dagger.hilt.InstallIn
+import dagger.hilt.components.SingletonComponent
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import javax.inject.Singleton
+
+data class TtsStatus(val status: TtsRequest.Status)
+
+@Module
+@InstallIn(SingletonComponent::class)
+object RobotModule {
+    @Provides
+    @Singleton
+    fun provideRobotController() = RobotController()
+}
+
+class RobotController():
+    OnRobotReadyListener,
+        Robot.TtsListener
+{
+    private val robot = Robot.getInstance() // This is needed to reference the data coming from Temi
+
+    private val _ttsStatus = MutableStateFlow( TtsStatus(status = TtsRequest.Status.PENDING) )
+    val ttsStatus = _ttsStatus.asStateFlow()
+
+    private val _isReady = MutableStateFlow( false )
+    val isReady = _isReady.asStateFlow()
+
+    //-------------------ACTIONS
+     public suspend fun speak(speech: String, haveFace: Boolean = true) {
+        val request = TtsRequest.create(
+            speech = speech,
+            isShowOnConversationLayer = false,
+            showAnimationOnly = haveFace,
+            language = TtsRequest.Language.EN_US
+        )
+
+        // Need to create TtsRequest
+        robot.speak(request)
+
+        while(ttsStatus.value.status != TtsRequest.Status.COMPLETED) {
+            delay(100L)
+        }
+    }
+    //-------------------
+        init {
+        robot.addOnRobotReadyListener(this)
+        robot.addTtsListener(this)
+                }
+
+    override fun onRobotReady(isReady: Boolean) {
+        if (!isReady) return
+        _isReady.value = true
+    }
+
+    override fun onTtsStatusChanged(ttsRequest: TtsRequest) {
+//        Log.i("onTtsStatusChanged", "status: ${ttsRequest.status}")
+        _ttsStatus.update {
+            TtsStatus(status = ttsRequest.status)
+        }
+    }
+}
+
+```
