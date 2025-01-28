@@ -196,7 +196,7 @@ public fun playThemeMusic(){
 ### Connecting the Function
 Call this function in the `onClick` effect of the button in the `Play_music` screen.
 
-```kotline
+```kotlin
 @Composable
 fun PlayMusicScreen(navController: NavController, viewModel: MainViewModel) {
     Column(
