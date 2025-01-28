@@ -12,7 +12,7 @@ Setting up ADB
 Creating your first Application
 - [Creating a new Application](New_Application)
 - [Formatting a Application](Format_Application)
-- [Adding a model in a Application](Model_Application)
+- [Adding a model to a Application](Model_Application)
 
 
 Sources
