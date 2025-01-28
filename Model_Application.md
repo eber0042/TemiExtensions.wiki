@@ -10,7 +10,7 @@ The model that we will be adding is called the **AudioPlayer**. As per the name,
 
 ## Step 1: Create the Model
 
-The first step is to create a model in the project file, repeating the same process as was done in [Formatting an Application](Format_Application). Ensure you use a `class` and name the file `AudioPlayer`. If you are not sure how this is done, please review **Step 3**.
+The first step is to create a model in the project file, repeating the same process as was done in [Formatting an Application](Format_Application). Ensure you use a `class` and name the file `AudioPlayer`. If you are not sure how this is done, please review **Step 3** from [Formatting an Application](Format_Application).
 
 ## Step 2: Add the AudioPlayer Code
 
