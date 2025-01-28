@@ -2,7 +2,7 @@
 
 ## Setting Up Navigation
 
-For this section, we will be learning how to communicate between the view and the viewmodel. For context, the view in your application is what is used to handle all the UI of your application. If possible, the amount of logic done here should be kept as minimal as possible. The viewmodel is where all the logic should be occurring. At this point, we will not worry about using the RoboController Model.
+For this section, we will be learning how to communicate between the view and the viewmodel. For context, the view in your application is what is used to handle all the UI of your application. If possible, the amount of logic done here should be kept as minimal as possible. The viewmodel is where all the logic should be occurring. At this point, we will not worry about using the RobotController Model.
 
 ### Adding Buttons and Screens
 
