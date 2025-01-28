@@ -69,7 +69,6 @@ The `onClick` input of the button is set to change the `navController` to the `P
 **Important:** To switch screens, replace `Play_music` with another enum from the `Screen` class.
 
 ```kotlin
-@RequiresApi(Build.VERSION_CODES.O)
 @Composable
 fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
     Column(
