@@ -10,8 +10,9 @@ Setting up ADB
 - [Set up Android Debug Bridge (ADB) (Windows)](ADB)
 
 Creating your first Application
-- [Creating a new application](New_Application)
+- [Creating a new Application](New_Application)
 - [Formatting a Application](Format_Application)
+- [Adding a model in a Application](Model_Application)
 
 
 Sources
