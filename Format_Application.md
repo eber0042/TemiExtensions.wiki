@@ -267,8 +267,7 @@ class MainActivity : ComponentActivity() {
                 val navController = rememberNavController()
                 val viewModel: MainViewModel = hiltViewModel()
 
-                val currentScreen = remember { mutableStateOf(Screen.Home.name) }
-
+           
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     NavHost(navController = navController, startDestination = Screen.Home.name, modifier = Modifier.padding(innerPadding)) {
                         composable(route = Screen.Home.name) {
