@@ -14,6 +14,8 @@ Creating your first Application
 - [Formatting a Application](Format_Application)
 - [Adding a model to a Application](Model_Application)
 
+Models
+- [AudioPlayer](AudioPlayer)
 
 Sources
 - [Tutorials](Tutorials)
