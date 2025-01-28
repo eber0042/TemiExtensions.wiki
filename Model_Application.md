@@ -102,11 +102,11 @@ This will create a **raw** file in the directory which will be used to store MP3
 
 ![model2](https://github.com/user-attachments/assets/e128a896-f33b-4278-8058-373b9919f6ee)
 
-5. In your file explorer, find the audio file you mentioned earlier (or any audio file of your choice). Use **CTRL+C** to copy the file from the directory into the **raw** folder in Android Studio. Please make sure to use all lowercase letters and no spaces when naming the file. If you do not, the file name will not be valid and will need to be changed.
+5. In your file explorer, find the audio file mentioned earlier (or any audio file of your choice). Use **CTRL+C** to copy the file from the directory into the **raw** folder in Android Studio. Please make sure to use all lowercase letters and no spaces when naming the file. If you do not, the file name will not be valid and will need to be changed.
 
 6. To change the name, right-click on the resource in question to expand the context menu. In the context menu, select **Refactor**, then **Rename**. This will allow renaming.
 
-For organization, the recommended naming convention is to use the category of the resource followed by its name. For example, the audio file we are adding could be called `backgroundMusic_coolMusic`.
+For organization, the recommended naming convention is to use the category of the resource followed by its name. For example, the audio file we are adding could be called `background_music_cool_music`.
 
 ![model3](https://github.com/user-attachments/assets/b4d8bed6-770c-48d8-83d0-7ca0d121e366)
 
