@@ -76,3 +76,66 @@ To enhance your understanding on developing on Android Studio, visit:
 ---
 
 With this handbook in hand, you are now equipped to embark on your journey of developing applications for the Temi robot!
+
+```kotlin
+package com.temi.demotemi
+
+import android.content.Context
+import android.media.MediaPlayer
+
+// Class responsible for managing audio playback
+class AudioPlayer(context: Context, private val soundManager: Int) {
+    // MediaPlayer instance initialized with the provided sound resource
+    private val mediaPlayer: MediaPlayer = MediaPlayer.create(context, soundManager).apply {
+        isLooping = true  // Set looping to true so the audio repeats automatically
+    }
+
+    // Function to start playing the audio
+    fun play() {
+        // Check if the audio is not already playing before starting playback
+        if (!mediaPlayer.isPlaying) {
+            mediaPlayer.start()
+        }
+    }
+
+    // Function to stop the audio playback and reset it to the beginning
+    fun stop() {
+        if (mediaPlayer.isPlaying) {
+            mediaPlayer.pause()      // Pause the playback
+            mediaPlayer.seekTo(0)    // Reset the playback position to the start
+        }
+    }
+
+    // Function to release resources held by the MediaPlayer when no longer needed
+    fun release() {
+        mediaPlayer.release()        // Free the MediaPlayer resources
+    }
+
+    // Function to set the volume for left and right channels individually
+    fun setVolume(leftVolume: Float, rightVolume: Float) {
+        mediaPlayer.setVolume(leftVolume, rightVolume)  // Adjust the left and right volume levels
+    }
+
+    // Function to set the volume to a specific level for both channels
+    fun setVolumeLevel(volumeLevel: Float) {
+        // Ensure the provided volume level is within the valid range (0.0 to 1.0)
+        val volume = volumeLevel.coerceIn(0.0f, 1.0f)
+        mediaPlayer.setVolume(volume, volume)  // Apply the same volume level to both channels
+    }
+
+    // Function to play the audio once (no looping)
+    fun playOnce() {
+        mediaPlayer.isLooping = false  // Disable looping
+        mediaPlayer.seekTo(0)         // Reset the playback position to the start
+
+        mediaPlayer.start()           // Start playback
+
+        // Set a listener to perform actions when playback is complete
+        mediaPlayer.setOnCompletionListener { mp ->
+            mp.seekTo(0)              // Reset the playback position to the start
+            mp.setOnCompletionListener(null)  // Remove the listener to avoid memory leaks
+            mp.release()              // Release the MediaPlayer resources
+        }
+    }
+}
+```
