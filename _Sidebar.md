@@ -13,7 +13,7 @@ Creating your first Application
 - [Creating a new Application](New_Application)
 - [Formatting a Application](Format_Application)
 - [Adding a model to a Application](Model_Application)
-- [Creating communication between the View and the ViewModel](View_ViewModel)
+- [Communication between View and ViewModel](View_ViewModel)
 
 Models
 - [AudioPlayer](AudioPlayer)
