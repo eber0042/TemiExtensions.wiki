@@ -2,7 +2,7 @@
 
 As was talked about in the previous section, Android Studio uses a **View**, **ViewModel**, **Model** method for organizing code. For the majority of applications, there will be no need to add new views and viewmodels. However, there may be a need to add new models. 
 
-For context, models are added into a program when there is a need for a distinct class to be used. In the previous code, we added the `RoboController`, which is considered a model. This model is used to handle everything needed for the Temi. The **ViewModel** then functions, such as speaking or moving, to get the Temi to do something. 
+For context, models are added into a program when there is a need for a distinct class to be used. In the previous code, we added the `RobotController`, which is considered a model. This model is used to handle everything needed for the Temi. The **ViewModel** then functions, such as speaking or moving, to get the Temi to do something. 
 
 By separating the model from the ViewModel, it helps manage and improve the readability of the code. Hence, for this section, we will be adding a new model into the application.
 
