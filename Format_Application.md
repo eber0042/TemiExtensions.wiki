@@ -154,7 +154,7 @@ private val robot = Robot.getInstance() // This is needed to reference the data 
     val isReady = _isReady.asStateFlow()
 
     init {
-        // Initialization logic
+        robot.addOnRobotReadyListener(this)
     }
 
     override fun onRobotReady(isReady: Boolean) {
