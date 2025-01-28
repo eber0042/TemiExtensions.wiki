@@ -148,6 +148,8 @@ object RobotModule {
 }
 
 class RobotController : OnRobotReadyListener {
+private val robot = Robot.getInstance() // This is needed to reference the data coming from Temi
+
     init {
         // Initialization logic
     }
