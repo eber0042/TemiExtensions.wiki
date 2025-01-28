@@ -14,6 +14,7 @@ Creating your first Application
 - [Formatting a Application](Format_Application)
 - [Adding a model to a Application](Model_Application)
 - [Communication between View and ViewModel](View_ViewModel)
+- [Setting up the RobotController](RobotController)
 
 Models
 - [AudioPlayer](AudioPlayer)
