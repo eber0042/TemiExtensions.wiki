@@ -14,7 +14,7 @@ The first step is to create a model in the project file, repeating the same proc
 
 ## Step 2: Add the AudioPlayer Code
 
-Within the new `AudioPlayer` model, add the following code. For more information on what it can do, go to **{NEED TO ADD THIS IN}**:
+Within the new `AudioPlayer` model, add the following code. For more information on what it can do, go to [AudioPlayer](AudioPlayer):
 
 ```kotlin
 package com.temi.demotemi
