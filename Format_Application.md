@@ -256,10 +256,8 @@ fun Gif(imageId: Int) {
 }
 
 @AndroidEntryPoint
-@RequiresApi(Build.VERSION_CODES.R)
 class MainActivity : ComponentActivity() {
-    @RequiresApi(Build.VERSION_CODES.R)
-    override fun onCreate(savedInstanceState: Bundle?) {
+     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
         setContent {
@@ -280,7 +278,6 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-@RequiresApi(Build.VERSION_CODES.O)
 @Composable
 fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
     Text("Hello Android")
