@@ -150,12 +150,17 @@ object RobotModule {
 class RobotController : OnRobotReadyListener {
 private val robot = Robot.getInstance() // This is needed to reference the data coming from Temi
 
+    private val _isReady = MutableStateFlow( false )
+    val isReady = _isReady.asStateFlow()
+
     init {
         // Initialization logic
     }
 
     override fun onRobotReady(isReady: Boolean) {
-        TODO("Not yet implemented")
+        if (!isReady) return
+
+        _isReady.value = true
     }
 }
 ```
