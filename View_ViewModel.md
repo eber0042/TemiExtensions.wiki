@@ -194,7 +194,7 @@ public fun playThemeMusic(){
 ```
 
 ### Connecting the Function
-Call this function in the `onClick` effect of the button in the `Play_music` screen.
+Call this function in the `onClick` effect of the button in the `Play_music` screen. Now the music will only play when this button is pressed.
 
 ```kotlin
 @Composable
