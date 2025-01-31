@@ -51,7 +51,7 @@ The `RobotController` module provides an interface for controlling and interacti
 ---
 
 ## Function Details
-### speak
+## speak
 **Description:** Makes the robot speak a given text.
 
 **Input:**
@@ -61,7 +61,7 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### turnBy
+## turnBy
 **Description:** Rotates the robot by a specified angle.
 
 **Input:**
@@ -71,7 +71,7 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### tiltAngle
+## tiltAngle
 **Description:** Adjusts the robot's tilt angle.
 
 **Input:**
@@ -81,14 +81,14 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### listOfLocations
+## listOfLocations
 **Description:** Logs stored locations.
 
 **Input:** None
 
 **Output:** Logs the list of locations.
 
-### goTo
+## goTo
 **Description:** Moves the robot to a predefined location.
 
 **Input:**
@@ -97,7 +97,7 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### setGoToSpeed
+## setGoToSpeed
 **Description:** Sets the robot's movement speed.
 
 **Input:**
@@ -105,7 +105,7 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### goToPosition
+## goToPosition
 **Description:** Moves the robot to a specific position.
 
 **Input:**
@@ -113,7 +113,7 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### skidJoy
+## skidJoy
 **Description:** Moves the robot with joystick-style controls.
 
 **Input:**
@@ -122,7 +122,7 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### askQuestion
+## askQuestion
 **Description:** Makes the robot ask a question.
 
 **Input:**
@@ -130,35 +130,35 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### wakeUp
+## wakeUp
 **Description:** Wakes up the robot.
 
 **Input:** None
 
 **Output:** None
 
-### finishConversation
+## finishConversation
 **Description:** Ends the current conversation.
 
 **Input:** None
 
 **Output:** None
 
-### getPosition
+## getPosition
 **Description:** Retrieves the robot's position.
 
 **Input:** None
 
 **Output:** `Position`
 
-### getMapData
+## getMapData
 **Description:** Retrieves the map data.
 
 **Input:** None
 
 **Output:** `MapDataModel?`
 
-### detectionMode
+## detectionMode
 **Description:** Toggles object detection mode.
 
 **Input:**
@@ -166,7 +166,7 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### togglePowerButton
+## togglePowerButton
 **Description:** Enables or disables the power button.
 
 **Input:**
@@ -174,14 +174,14 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### getPositionYaw
+## getPositionYaw
 **Description:** Retrieves the yaw value of the robot.
 
 **Input:** None
 
 **Output:** `Float`
 
-### volumeControl
+## volumeControl
 **Description:** Adjusts the robot's volume.
 
 **Input:**
@@ -189,7 +189,7 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### setMainButtonMode
+## setMainButtonMode
 **Description:** Enables or disables the main button.
 
 **Input:**
@@ -197,7 +197,7 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### setCliffSensorOn
+## setCliffSensorOn
 **Description:** Toggles cliff sensors.
 
 **Input:**
@@ -205,21 +205,25 @@ The `RobotController` module provides an interface for controlling and interacti
 
 **Output:** None
 
-### stopMovement
+## stopMovement
 **Description:** Stops all robot movement.
 
 **Input:** None
 
 **Output:** None
 
-### constrainBeWith
+---
+
+## constrainBeWith
 **Description:** Constrains the "Be With Me" behavior.
 
 **Input:** None
 
 **Output:** None
 
-### getBatteryLevel
+---
+
+## getBatteryLevel
 **Description:** Retrieves the battery level.
 
 **Input:** None
