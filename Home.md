@@ -31,6 +31,32 @@ When setting up an application it is important to understand up permissions on T
 You can learn how to set up OpenCV for your application [here](https://docs.opencv.org/4.x/d5/df8/tutorial_dev_with_OCV_on_Android.html).
 
 ---
+## Naming Rules for Resource Names
+
+1. **Use Lowercase Letters:**
+   - Resource names must be in lowercase letters. Uppercase letters are not allowed.
+
+2. **Use Underscores as Separators:**
+   - Use underscores (`_`) to separate words in resource names. Spaces are not allowed. For example:
+     - Valid: `welcome_message`
+     - Invalid: `WelcomeMessage`, `welcome message`
+
+3. **No Special Characters:**
+   - Avoid using special characters (e.g., `@`, `#`, `!`, etc.) in resource names. Only letters, numbers, and underscores are permitted.
+
+4. **Start with a Letter:**
+   - Resource names should start with a letter (a-z). They cannot start with a number or an underscore.
+
+5. **Avoid Reserved Words:**
+   - Avoid using reserved words or keywords used by the Android framework or Java/Kotlin programming languages as resource names.
+
+6. **Descriptive Names:**
+   - Choose descriptive names that clearly indicate the purpose or content of the resource. This makes your code more readable and maintainable. For example:
+     - Use `button_submit` instead of `btn1`.
+
+7. **Consistency:**
+   - Maintain consistency in naming conventions throughout your project. If you choose a specific style (e.g., using underscores), use it consistently across all resource names.
+
 
 ## Programming Languages and Prerequisites
 
