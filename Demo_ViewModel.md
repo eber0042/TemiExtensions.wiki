@@ -452,9 +452,62 @@ The `setCliffSensorOn()` function enables or disables the cliff sensor.
 #### Outputs:
 - None
 
+
+
+
+# CHATGPT & Speech V1
+
+### Brief Explanation
+This section contains functions that handle listening to user input, sending messages to ChatGPT, and asking questions with speech interaction.
+
+### Functions Table
+
+| Function Name      | Description                                                         |
+|--------------------|---------------------------------------------------------------------|
+| [`listen()`](#listen)           | Listens for user input and updates the speech value.                |
+| [`sendMessage()`](#sendMessage)      | Sends a message to ChatGPT and logs the response.                   |
+| [`askQuestion()`](#askQuestion)      | Asks a question using speech interaction and processes the response.|
+
+## Detailed Function Descriptions
+
+### [listen()](#listen)
+The `listen()` function listens for user input and updates the speech value.
+
+#### Inputs:
+- None
+
+#### Outputs:
+- None
+
 ---
 
-## CHATGPT & Speech V1
+### [sendMessage()](#sendMessage)
+The `sendMessage()` function sends a message to ChatGPT and logs the response.
+
+#### Inputs:
+- `openAI: OpenAI` - The OpenAI instance.
+- `userResponse: String` - The user's response to be sent.
+- `info: String` - Information explaining how ChatGPT should act to prompts (default: "Replace with information explaining how ChatGPT should act to prompts").
+
+#### Outputs:
+- None
+
+---
+
+### [askQuestion()](#askQuestion)
+The `askQuestion()` function asks a question using speech interaction and processes the response.
+
+#### Inputs:
+- `askGPT: Boolean` (default `true`) - Whether to ask ChatGPT.
+- `info: String` - Information explaining how ChatGPT should act to prompts.
+- `script: String` (default "none") - Additional script information.
+
+#### Outputs:
+- None
+
+
+
+# CHATGPT & Speech V2
 
 ### Brief Explanation
 This section contains functions that handle creating speaking threads, speaking with various conditions, and forcing speech in the Temi robot.
@@ -463,14 +516,14 @@ This section contains functions that handle creating speaking threads, speaking 
 
 | Function Name        | Description                                                         |
 |----------------------|---------------------------------------------------------------------|
-| `createSpeakThread`  | Creates and starts a thread for speaking sentences.                 |
-| `speak`              | Speaks the given text with optional conditions and interrupts.      |
-| `basicSpeak`         | Speaks the given text without any interrupt conditions.             |
-| `forcedSpeak`        | Forces the robot to speak the given text until it starts.           |
+| [`createSpeakThread()`](#createSpeakThread)  | Creates and starts a thread for speaking sentences.                 |
+| [`speak()`](#speak)              | Speaks the given text with optional conditions and interrupts.      |
+| [`basicSpeak()`](#basicSpeak)         | Speaks the given text without any interrupt conditions.             |
+| [`forcedSpeak()`](#forcedSpeak)        | Forces the robot to speak the given text until it starts.           |
 
 ## Detailed Function Descriptions
 
-### createSpeakThread()
+### [createSpeakThread()](#createSpeakThread)
 The `createSpeakThread()` function creates and starts a thread for speaking sentences.
 
 #### Inputs:
@@ -487,7 +540,7 @@ The `createSpeakThread()` function creates and starts a thread for speaking sent
 
 ---
 
-### speak()
+### [speak()](#speak)
 The `speak()` function speaks the given text with optional conditions and interrupts.
 
 #### Inputs:
@@ -504,7 +557,7 @@ The `speak()` function speaks the given text with optional conditions and interr
 
 ---
 
-### basicSpeak()
+### [basicSpeak()](#basicSpeak)
 The `basicSpeak()` function speaks the given text without any interrupt conditions.
 
 #### Inputs:
@@ -517,7 +570,7 @@ The `basicSpeak()` function speaks the given text without any interrupt conditio
 
 ---
 
-### forcedSpeak()
+### [forcedSpeak()](#forcedSpeak)
 The `forcedSpeak()` function forces the robot to speak the given text until it starts.
 
 #### Inputs:
@@ -526,61 +579,9 @@ The `forcedSpeak()` function forces the robot to speak the given text until it s
 #### Outputs:
 - None
 
----
 
-## CHATGPT & Speech V1
 
-### Brief Explanation
-This section contains functions that handle listening to user input, sending messages to ChatGPT, and asking questions with speech interaction.
-
-### Functions Table
-
-| Function Name      | Description                                                         |
-|--------------------|---------------------------------------------------------------------|
-| `listen`           | Listens for user input and updates the speech value.                |
-| `sendMessage`      | Sends a message to ChatGPT and logs the response.                   |
-| `askQuestion`      | Asks a question using speech interaction and processes the response.|
-
-## Detailed Function Descriptions
-
-### listen()
-The `listen()` function listens for user input and updates the speech value.
-
-#### Inputs:
-- None
-
-#### Outputs:
-- None
-
----
-
-### sendMessage()
-The `sendMessage()` function sends a message to ChatGPT and logs the response.
-
-#### Inputs:
-- `openAI: OpenAI` - The OpenAI instance.
-- `userResponse: String` - The user's response to be sent.
-- `info: String` - Information explaining how ChatGPT should act to prompts (default: "Replace with information explaining how ChatGPT should act to prompts").
-
-#### Outputs:
-- None
-
----
-
-### askQuestion()
-The `askQuestion()` function asks a question using speech interaction and processes the response.
-
-#### Inputs:
-- `askGPT: Boolean` (default `true`) - Whether to ask ChatGPT.
-- `info: String` - Information explaining how ChatGPT should act to prompts.
-- `script: String` (default "none") - Additional script information.
-
-#### Outputs:
-- None
-
----
-
-## RobotController Variables
+# RobotController Variables
 
 ### Brief Explanation
 This section contains variables that collect data from various services within the `RobotController`, such as speech state, detection state, movement status, and user interactions.
@@ -589,24 +590,24 @@ This section contains variables that collect data from various services within t
 
 | Variable Name             | Description                                                          |
 |---------------------------|----------------------------------------------------------------------|
-| `ttsStatus`               | Current speech state.                                                |
-| `detectionStatus`         | Status change of the detection state.                                |
-| `detectionData`           | Data change of the detection state.                                  |
-| `movementStatus`          | Status change of the movement state.                                 |
-| `lifted`                  | Indicates if the robot is lifted.                                    |
-| `dragged`                 | Indicates if the robot is dragged.                                   |
-| `askResult`               | Result of a user query or command.                                   |
-| `language`                | Current language setting.                                            |
-| `wakeUp`                  | Wake-up status of the robot.                                         |
-| `waveForm`                | Waveform data for visual representation.                             |
-| `conversationStatus`      | Current status of an ongoing conversation.                           |
-| `conversationAttached`    | Indicates if a conversation is attached.                             |
-| `locationState`           | Current state of the robot's location.                               |
-| `beWithMeStatus`          | Status of the "be with me" feature.                                  |
+| [`ttsStatus`](#ttsStatus)               | Current speech state.                                                |
+| [`detectionStatus`](#detectionStatus)         | Status change of the detection state.                                |
+| [`detectionData`](#detectionData)           | Data change of the detection state.                                  |
+| [`movementStatus`](#movementStatus)          | Status change of the movement state.                                 |
+| [`lifted`](#lifted)                  | Indicates if the robot is lifted.                                    |
+| [`dragged`](#dragged)                 | Indicates if the robot is dragged.                                   |
+| [`askResult`](#askResult)               | Result of a user query or command.                                   |
+| [`language`](#language)                | Current language setting.                                            |
+| [`wakeUp`](#wakeUp)                  | Wake-up status of the robot.                                         |
+| [`waveForm`](#waveForm)                | Waveform data for visual representation.                             |
+| [`conversationStatus`](#conversationStatus)      | Current status of an ongoing conversation.                           |
+| [`conversationAttached`](#conversationAttached)    | Indicates if a conversation is attached.                             |
+| [`locationState`](#locationState)           | Current state of the robot's location.                               |
+| [`beWithMeStatus`](#beWithMeStatus)          | Status of the "be with me" feature.                                  |
 
 ## Detailed Function Descriptions
 
-### ttsStatus
+### [ttsStatus()](#ttsStatus)
 This variable indicates the current speech state.
 
 #### Inputs:
@@ -617,7 +618,7 @@ This variable indicates the current speech state.
 
 ---
 
-### detectionStatus
+### [detectionStatus()](#detectionStatus)
 This variable indicates the status change of the detection state.
 
 #### Inputs:
@@ -628,7 +629,7 @@ This variable indicates the status change of the detection state.
 
 ---
 
-### detectionData
+### [detectionData()](#detectionData)
 This variable indicates the data change of the detection state.
 
 #### Inputs:
@@ -639,7 +640,7 @@ This variable indicates the data change of the detection state.
 
 ---
 
-### movementStatus
+### [movementStatus()](#movementStatus)
 This variable indicates the status change of the movement state.
 
 #### Inputs:
@@ -650,7 +651,7 @@ This variable indicates the status change of the movement state.
 
 ---
 
-### lifted
+### [lifted()](#lifted)
 This variable indicates if the robot is lifted.
 
 #### Inputs:
@@ -661,7 +662,7 @@ This variable indicates if the robot is lifted.
 
 ---
 
-### dragged
+### [dragged()](#dragged)
 This variable indicates if the robot is dragged.
 
 #### Inputs:
@@ -672,7 +673,7 @@ This variable indicates if the robot is dragged.
 
 ---
 
-### askResult
+### [askResult()](#askResult)
 This variable stores the result of a user query or command.
 
 #### Inputs:
@@ -683,7 +684,7 @@ This variable stores the result of a user query or command.
 
 ---
 
-### language
+### [language()](#language)
 This variable indicates the current language setting.
 
 #### Inputs:
@@ -694,7 +695,7 @@ This variable indicates the current language setting.
 
 ---
 
-### wakeUp
+### [wakeUp()](#wakeUp)
 This variable indicates the wake-up status of the robot.
 
 #### Inputs:
@@ -705,7 +706,7 @@ This variable indicates the wake-up status of the robot.
 
 ---
 
-### waveForm
+### [waveForm()](#waveForm)
 This variable stores waveform data for visual representation.
 
 #### Inputs:
@@ -716,7 +717,7 @@ This variable stores waveform data for visual representation.
 
 ---
 
-### conversationStatus
+### [conversationStatus()](#conversationStatus)
 This variable indicates the current status of an ongoing conversation.
 
 #### Inputs:
@@ -727,7 +728,7 @@ This variable indicates the current status of an ongoing conversation.
 
 ---
 
-### conversationAttached
+### [conversationAttached()](#conversationAttached)
 This variable indicates if a conversation is attached.
 
 #### Inputs:
@@ -738,7 +739,7 @@ This variable indicates if a conversation is attached.
 
 ---
 
-### locationState
+### [locationState()](#locationState)
 This variable indicates the current state of the robot's location.
 
 #### Inputs:
@@ -749,16 +750,17 @@ This variable indicates the current state of the robot's location.
 
 ---
 
-### beWithMeStatus
+### [beWithMeStatus()](#beWithMeStatus)
 This variable indicates the status of the "be with me" feature.
 
 #### Inputs:
 - None
 
 #### Outputs:
-- `State` - The status of the "be with me" feature.
+- `State` - The status of the "be with me" feature
 
----
+
+
 
 ## Data Collection Variables ViewModel
 
@@ -1172,7 +1174,11 @@ This flag indicates if there was an error with GPT.
 #### Outputs:
 - `Boolean` - Returns `true` if there was an
 
-## Functions for View
+
+
+
+
+# Functions for View
 
 ### Brief Explanation
 This section contains functions related to the view and user interactions, such as detecting misuse states and controlling the volume of the Temi robot.
@@ -1181,12 +1187,12 @@ This section contains functions related to the view and user interactions, such 
 
 | Function Name       | Description                                            |
 |---------------------|--------------------------------------------------------|
-| `isMisuseState`     | Checks if the current state is one of misuse, such as being dragged or lifted. |
-| `volumeControl`     | Controls the volume of the Temi robot.                 |
+| [`isMisuseState`](#isMisuseState)     | Checks if the current state is one of misuse, such as being dragged or lifted. |
+| [`volumeControl`](#volumeControl)     | Controls the volume of the Temi robot.                 |
 
 ## Detailed Function Descriptions
 
-### isMisuseState()
+### [isMisuseState()](#isMisuseState)
 The `isMisuseState()` function checks if the current state is one of misuse, such as being dragged or lifted.
 
 #### Inputs:
@@ -1197,7 +1203,7 @@ The `isMisuseState()` function checks if the current state is one of misuse, suc
 
 ---
 
-### volumeControl()
+### [volumeControl()](#volumeControl)
 The `volumeControl()` function controls the volume of the Temi robot.
 
 #### Inputs:
@@ -1206,10 +1212,8 @@ The `volumeControl()` function controls the volume of the Temi robot.
 #### Outputs:
 - None
 
----
 
-
-## System Functions
+# System Functions 
 
 ### Brief Explanation
 This section contains utility functions used to perform various system-level operations, such as delays, condition checks, and angle calculations.
@@ -1218,14 +1222,14 @@ This section contains utility functions used to perform various system-level ope
 
 | Function Name       | Description                                            |
 |---------------------|--------------------------------------------------------|
-| `buffer`            | Suspends the coroutine for 100 milliseconds.           |
-| `conditionTimer`    | Waits for a condition to be met within a specified time.|
-| `conditionGate`     | Continuously checks a condition with pauses to avoid busy-waiting.|
-| `getDirectedAngle`  | Computes the directed angle difference between two angles.|
+| [`buffer`](#buffer)            | Suspends the coroutine for 100 milliseconds.           |
+| [`conditionTimer`](#conditionTimer)    | Waits for a condition to be met within a specified time.|
+| [`conditionGate`](#conditionGate)     | Continuously checks a condition with pauses to avoid busy-waiting.|
+| [`getDirectedAngle`](#getDirectedAngle)  | Computes the directed angle difference between two angles.|
 
 ## Detailed Function Descriptions
 
-### buffer()
+### [buffer()](#buffer)
 The `buffer()` function suspends the coroutine for 100 milliseconds.
 
 #### Inputs:
@@ -1236,7 +1240,7 @@ The `buffer()` function suspends the coroutine for 100 milliseconds.
 
 ---
 
-### conditionTimer()
+### [conditionTimer()](#conditionTimer)
 The `conditionTimer()` function waits for a condition to be met within a specified time.
 
 #### Inputs:
@@ -1248,7 +1252,7 @@ The `conditionTimer()` function waits for a condition to be met within a specifi
 
 ---
 
-### conditionGate()
+### [conditionGate()](#conditionGate)
 The `conditionGate()` function continuously checks a condition and pauses between checks to prevent busy-waiting.
 
 #### Inputs:
@@ -1259,7 +1263,7 @@ The `conditionGate()` function continuously checks a condition and pauses betwee
 
 ---
 
-### getDirectedAngle()
+### [getDirectedAngle()](#getDirectedAngle)
 The `getDirectedAngle()` function computes the directed angle difference between two angles.
 
 #### Inputs:
@@ -1269,5 +1273,4 @@ The `getDirectedAngle()` function computes the directed angle difference between
 #### Outputs:
 - `difference: Double` - The directed angle difference, normalized to the range -180 to 180 degrees.
 
----
 
