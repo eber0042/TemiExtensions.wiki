@@ -16,6 +16,9 @@ Creating your first Application
 - [Communication between View and ViewModel](View_ViewModel)
 - [Setting up the RobotController](RobotController)
 
+Setup application
+- [Set up TemiTourv2](TemiTourV2)
+
 Models
 - [AudioPlayer](AudioPlayer)
 - [RobotController (Demo Temi)](Demo)
