@@ -8,8 +8,6 @@ Welcome to the comprehensive handbook for setting up your development station to
 
 For developing purposes, it is highly recommended to use a version 3 Temi and not version 2. The version 2 has a lot of issues which made developing applications for it very inconvenient. While there are work arounds for using the version, as of the current version of this document there is no inclusion of these work arounds. While it is still possible to work with the version 2, the focus of this documentation is for the version 3.
 
-**NEED TO ADD MORE INFORMATION FOR THE DOC HERE
-
 # Main Applications
 - [Quiz with Temp](https://github.com/eber0042/Quiz-with-Temp)
 - [Library](https://github.com/eber0042/Library)
@@ -28,7 +26,7 @@ For developing purposes, it is highly recommended to use a version 3 Temi and no
 
 To effectively understand this guide, it is recommended to have some computer literacy skills as well as a basic understanding of code. While a background in coding is not necessary, the more knowledge you have, the better.
 
-When setting up an application it is important to understand up permissions on Temi Robots works. Please go to [here](https://github.com/robotemi/sdk/wiki/permission) to find out more information on how to add permission to an application.
+When setting up an application it is important to understand up permissions on Temi Robots works. Please go to [here](https://github.com/robotemi/sdk/wiki/permission) to find out more information on how to add permission to an application. To give permission to an application goto `Apps & Permissions -> Permissions` and grant permission for each option as needed.
 
 You can learn how to set up OpenCV for your application [here](https://docs.opencv.org/4.x/d5/df8/tutorial_dev_with_OCV_on_Android.html).
 
