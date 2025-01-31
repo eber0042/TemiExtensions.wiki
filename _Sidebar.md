@@ -18,6 +18,8 @@ Creating your first Application
 
 Setup application
 - [Set up TemiTourv2](TemiTourV2)
+- [Set up Quiz with Temp(Quiz_with_Temp)
+-- How to add new quizzes into the Quiz Application!
 
 Models
 - [AudioPlayer](AudioPlayer)
