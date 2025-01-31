@@ -10,9 +10,27 @@ For developing purposes, it is highly recommended to use a version 3 Temi and no
 
 **NEED TO ADD MORE INFORMATION FOR THE DOC HERE
 
+# Main Applications
+- [Quiz with Temp](https://github.com/eber0042/Quiz-with-Temp)
+- [Library](https://github.com/eber0042/Library)
+- [OH2024](https://github.com/eber0042/OH2024)
+- [TemiTourV2](https://github.com/eber0042/TemiTourV2)
+
+# Sub Applications
+- [Quiz with Temi](https://github.com/eber0042/Quiz-with-Temi)
+- [TemiTour](https://github.com/eber0042/TemiTour)
+- [greetmi](https://github.com/eber0042/greetmi)
+
+# Test Applications
+- [TemiBlueTooth](https://github.com/eber0042/TemiBlueTooth)
+- [emotiondetection](https://github.com/eber0042/emotiondetection)
+- [temisdkframe](https://github.com/eber0042/temisdkframe)
+
 To effectively understand this guide, it is recommended to have some computer literacy skills as well as a basic understanding of code. While a background in coding is not necessary, the more knowledge you have, the better.
 
 When setting up an application it is important to understand up permissions on Temi Robots works. Please go to [here](https://github.com/robotemi/sdk/wiki/permission) to find out more information on how to add permission to an application.
+
+You can learn how to set up OpenCV for your application [here](https://docs.opencv.org/4.x/d5/df8/tutorial_dev_with_OCV_on_Android.html).
 
 ---
 
