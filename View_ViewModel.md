@@ -196,7 +196,7 @@ public fun playThemeMusic(){
 ### Connecting the Function
 Call this function in the `onClick` effect of the button in the `Play_music` screen. Now the music will only play when this button is pressed.
 
-**Note**: We have attached the variable themeMusic to an AudioPlayer. Instead of using a function to call play this can be done directly within the theme. This change has been done in the final code.
+**Note**: We have attached the variable themeMusic to an AudioPlayer. Instead of using a function to call play, this can be done directly within the view. This change has been done in the final code and is more preferable to do.
 
 ```kotlin
 @Composable
