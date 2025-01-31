@@ -1,4 +1,4 @@
-## Enums Definitions
+# Enums Definitions
 
 ### Brief Explanation
 This section contains enumerations (`enum class`) used to define various states and actions within the application, such as screen views, action states, distances, and movement types.
@@ -7,17 +7,17 @@ This section contains enumerations (`enum class`) used to define various states 
 
 | Enum Name       | Description                                          |
 |-----------------|------------------------------------------------------|
-| `Screen`        | Records all screens currently present in the app.    |
-| `State`         | Tracks other action states.                          |
-| `YDirection`    | Tracks Y-axis distance.                              |
-| `XDirection`    | Tracks X-axis distance.                              |
-| `YMovement`     | Tracks Y-axis based movement.                        |
-| `XMovement`     | Tracks X-axis based movement.                        |
-| `TourState`     | Creates tour states.                                 |
+| [`Screen`](#Screen)        | Records all screens currently present in the app.    |
+| [`State`](#State)         | Tracks other action states.                          |
+| [`YDirection`](#YDirection)    | Tracks Y-axis distance.                              |
+| [`XDirection`](#XDirection)    | Tracks X-axis distance.                              |
+| [`YMovement`](#YMovement)     | Tracks Y-axis based movement.                        |
+| [`XMovement`](#XMovement)     | Tracks X-axis based movement.                        |
+| [`TourState`](#TourState)     | Creates tour states.                                 |
 
 ## Detailed Enum Descriptions
 
-### Screen
+### [Screen](#Screen)
 This enum is used to record all screens currently present in the app.
 
 #### Values:
@@ -26,7 +26,7 @@ This enum is used to record all screens currently present in the app.
 
 ---
 
-### State
+### [State](#State)
 This enum tracks other action states.
 
 #### Values:
@@ -35,7 +35,7 @@ This enum tracks other action states.
 
 ---
 
-### YDirection
+### [YDirection](#YDirection)
 This enum tracks the Y-axis distance.
 
 #### Values:
@@ -46,7 +46,7 @@ This enum tracks the Y-axis distance.
 
 ---
 
-### XDirection
+### [XDirection](#XDirection)
 This enum tracks the X-axis distance.
 
 #### Values:
@@ -57,7 +57,7 @@ This enum tracks the X-axis distance.
 
 ---
 
-### YMovement
+### [YMovement](#YMovement)
 This enum tracks Y-axis based movement.
 
 #### Values:
@@ -67,7 +67,7 @@ This enum tracks Y-axis based movement.
 
 ---
 
-### XMovement
+### [XMovement](#XMovement)
 This enum tracks X-axis based movement.
 
 #### Values:
@@ -77,7 +77,7 @@ This enum tracks X-axis based movement.
 
 ---
 
-### TourState
+### [TourState](#TourState)
 This enum is used to create tour states.
 
 #### Values:
@@ -86,9 +86,9 @@ This enum is used to create tour states.
 - `NULL` - Represents a null state.
 - `TESTING` - Represents the testing state.
 
----
 
-## View
+
+# View
 
 ### Brief Explanation
 This section contains functions and variables related to the view and user interface, such as managing the current screen, handling image resources, and toggling GIF states.
@@ -97,12 +97,12 @@ This section contains functions and variables related to the view and user inter
 
 | Function Name          | Description                                             |
 |------------------------|---------------------------------------------------------|
-| `setCurrentScreen`     | Sets the current screen view.                           |
-| `toggleGif`            | Toggles the GIF play state.                             |
+| [`setCurrentScreen()`](#setCurrentScreen)     | Sets the current screen view.                           |
+| [`toggleGif()`](#toggleGif)            | Toggles the GIF play state.                             |
 
 ## Detailed Function Descriptions
 
-### setCurrentScreen()
+### [setCurrentScreen()](#setCurrentScreen)
 The `setCurrentScreen()` function sets the current screen view.
 
 #### Inputs:
@@ -113,7 +113,7 @@ The `setCurrentScreen()` function sets the current screen view.
 
 ---
 
-### toggleGif()
+### [toggleGif()](#toggleGif)
 The `toggleGif()` function toggles the GIF play state.
 
 #### Inputs:
@@ -156,9 +156,10 @@ The `_shouldPlayGif` and `shouldPlayGif` variables are `MutableStateFlow` and `S
 #### Outputs:
 - `StateFlow<Boolean>` - The current GIF play state.
 
----
 
-## State Machine
+
+
+# State Machine
 
 ### Brief Explanation
 This section contains functions related to the state machine of the Temi robot, including managing the tour state, handling interrupts, and controlling the overall tour flow.
@@ -167,17 +168,17 @@ This section contains functions related to the state machine of the Temi robot, 
 
 | Function Name              | Description                                                         |
 |----------------------------|---------------------------------------------------------------------|
-| `stateFinished`            | Sets the tour state as finished.                                    |
-| `stateMode`                | Sets the current state mode.                                        |
-| `idleSystem`               | Idles the system for a specified duration.                          |
-| `initiateTour`             | Initializes the tour setup.                                         |
-| `tourState`                | Sets the tour state and waits for its completion.                   |
-| `runTour`                  | Starts or stops the main tour.                                      |
-| `updateInterruptFlag`      | Updates the value of an interrupt flag.                             |
+| [`stateFinished()`](#stateFinished)            | Sets the tour state as finished.                                    |
+| [`stateMode()`](#stateMode)                | Sets the current state mode.                                        |
+| [`idleSystem()`](#idleSystem)               | Idles the system for a specified duration.                          |
+| [`initiateTour()`](#initiateTour)             | Initializes the tour setup.                                         |
+| [`tourState()`](#tourState)                | Sets the tour state and waits for its completion.                   |
+| [`runTour()`](#runTour)                  | Starts or stops the main tour.                                      |
+| [`updateInterruptFlag()`](#updateInterruptFlag)      | Updates the value of an interrupt flag.                             |
 
 ## Detailed Function Descriptions
 
-### stateFinished()
+### [stateFinished()](#stateFinished)
 The `stateFinished()` function sets the tour state as finished.
 
 #### Inputs:
@@ -188,7 +189,7 @@ The `stateFinished()` function sets the tour state as finished.
 
 ---
 
-### stateMode()
+### [stateMode()](#stateMode)
 The `stateMode()` function sets the current state mode.
 
 #### Inputs:
@@ -199,7 +200,7 @@ The `stateMode()` function sets the current state mode.
 
 ---
 
-### idleSystem()
+### [idleSystem()](#idleSystem)
 The `idleSystem()` function idles the system for a specified duration.
 
 #### Inputs:
@@ -210,7 +211,7 @@ The `idleSystem()` function idles the system for a specified duration.
 
 ---
 
-### initiateTour()
+### [initiateTour()](#initiateTour)
 The `initiateTour()` function initializes the tour setup.
 
 #### Inputs:
@@ -221,7 +222,7 @@ The `initiateTour()` function initializes the tour setup.
 
 ---
 
-### tourState()
+### [tourState()](#tourState)
 The `tourState()` function sets the tour state and waits for its completion.
 
 #### Inputs:
@@ -232,7 +233,7 @@ The `tourState()` function sets the tour state and waits for its completion.
 
 ---
 
-### runTour()
+### [runTour()](#runTour)
 The `runTour()` function starts or stops the main tour.
 
 #### Inputs:
@@ -243,7 +244,7 @@ The `runTour()` function starts or stops the main tour.
 
 ---
 
-### updateInterruptFlag()
+### [updateInterruptFlag()](#updateInterruptFlag)
 The `updateInterruptFlag()` function updates the value of an interrupt flag.
 
 #### Inputs:
@@ -253,9 +254,9 @@ The `updateInterruptFlag()` function updates the value of an interrupt flag.
 #### Outputs:
 - None
 
----
 
-## Text Processing
+
+# Text Processing
 
 ### Brief Explanation
 This section contains functions that handle text processing, including confirming user actions, checking proximity, extracting names, and checking for keyword phrases.
@@ -264,14 +265,14 @@ This section contains functions that handle text processing, including confirmin
 
 | Function Name              | Description                                                                 |
 |----------------------------|-----------------------------------------------------------------------------|
-| `getUseConfirmation`       | Confirms user actions with speech interaction and conditional logic.         |
-| `exitCaseCheckIfUserClose` | Checks if the user is close and speaks accordingly.                         |
-| `extractName`              | Extracts a name from the user's response based on common patterns.           |
-| `containsPhraseInOrder`    | Checks for the presence of keyword phrases in the user's response.           |
+| [`getUseConfirmation()`](#getUseConfirmation)       | Confirms user actions with speech interaction and conditional logic.         |
+| [`exitCaseCheckIfUserClose()`](#exitCaseCheckIfUserClose) | Checks if the user is close and speaks accordingly.                         |
+| [`extractName()`](#extractName)              | Extracts a name from the user's response based on common patterns.           |
+| [`containsPhraseInOrder()`](#containsPhraseInOrder)    | Checks for the presence of keyword phrases in the user's response.           |
 
 ## Detailed Function Descriptions
 
-### getUseConfirmation()
+### [getUseConfirmation()](#getUseConfirmation)
 The `getUseConfirmation()` function confirms user actions with speech interaction and conditional logic.
 
 #### Inputs:
@@ -288,7 +289,7 @@ The `getUseConfirmation()` function confirms user actions with speech interactio
 
 ---
 
-### exitCaseCheckIfUserClose()
+### [exitCaseCheckIfUserClose()](#exitCaseCheckIfUserClose)
 The `exitCaseCheckIfUserClose()` function checks if the user is close and speaks accordingly.
 
 #### Inputs:
@@ -300,7 +301,7 @@ The `exitCaseCheckIfUserClose()` function checks if the user is close and speaks
 
 ---
 
-### extractName()
+### [extractName()](#extractName)
 The `extractName()` function extracts a name from the user's response based on common patterns.
 
 #### Inputs:
@@ -311,7 +312,7 @@ The `extractName()` function extracts a name from the user's response based on c
 
 ---
 
-### containsPhraseInOrder()
+### [containsPhraseInOrder()](#containsPhraseInOrder)
 The `containsPhraseInOrder()` function checks for the presence of keyword phrases in the user's response.
 
 #### Inputs:
@@ -333,19 +334,19 @@ This section contains functions that perform various actions with the Temi robot
 
 | Function Name        | Description                                                         |
 |----------------------|---------------------------------------------------------------------|
-| `goTo`               | Navigates to a specified location with optional conditions and interrupts.|
-| `stopMovement`       | Stops the current movement of the robot.                            |
-| `tiltAngle`          | Tilts the robot's angle to a specified degree.                      |
-| `goToSpeed`          | Sets the speed level for navigating to a location.                  |
-| `skidJoy`            | Performs a skid joy movement based on given parameters.             |
-| `updateInterruptFlag`| Updates the value of an interrupt flag.                             |
-| `turnBy`             | Turns the robot by a specified degree.                              |
-| `setMainButtonMode`  | Enables or disables the main button mode.                           |
-| `setCliffSensorOn`   | Enables or disables the cliff sensor.                               |
+| [`goTo()`](#goTo)               | Navigates to a specified location with optional conditions and interrupts.|
+| [`stopMovement()`](#stopMovement)       | Stops the current movement of the robot.                            |
+| [`tiltAngle()`](#tiltAngle)          | Tilts the robot's angle to a specified degree.                      |
+| [`goToSpeed()`](#goToSpeed)          | Sets the speed level for navigating to a location.                  |
+| [`skidJoy()`](#skidJoy)            | Performs a skid joy movement based on given parameters.             |
+| [`updateInterruptFlag()`](#updateInterruptFlag)| Updates the value of an interrupt flag.                             |
+| [`turnBy()`](#turnBy)             | Turns the robot by a specified degree.                              |
+| [`setMainButtonMode()`](#setMainButtonMode)  | Enables or disables the main button mode.                           |
+| [`setCliffSensorOn()`](#setCliffSensorOn)   | Enables or disables the cliff sensor.                               |
 
 ## Detailed Function Descriptions
 
-### goTo()
+### [goTo()](#goTo)
 The `goTo()` function navigates to a specified location with optional conditions and interrupts.
 
 #### Inputs:
@@ -363,7 +364,7 @@ The `goTo()` function navigates to a specified location with optional conditions
 
 ---
 
-### stopMovement()
+### [stopMovement()](#stopMovement)
 The `stopMovement()` function stops the current movement of the robot.
 
 #### Inputs:
@@ -374,7 +375,7 @@ The `stopMovement()` function stops the current movement of the robot.
 
 ---
 
-### tiltAngle()
+### [tiltAngle()](#tiltAngle)
 The `tiltAngle()` function tilts the robot's angle to a specified degree.
 
 #### Inputs:
@@ -385,7 +386,7 @@ The `tiltAngle()` function tilts the robot's angle to a specified degree.
 
 ---
 
-### goToSpeed()
+### [goToSpeed()](#goToSpeed)
 The `goToSpeed()` function sets the speed level for navigating to a location.
 
 #### Inputs:
@@ -396,7 +397,7 @@ The `goToSpeed()` function sets the speed level for navigating to a location.
 
 ---
 
-### skidJoy()
+### [skidJoy()](#skidJoy)
 The `skidJoy()` function performs a skid joy movement based on given parameters.
 
 #### Inputs:
@@ -409,7 +410,7 @@ The `skidJoy()` function performs a skid joy movement based on given parameters.
 
 ---
 
-### updateInterruptFlag()
+### [updateInterruptFlag()](#updateInterruptFlag)
 The `updateInterruptFlag()` function updates the value of an interrupt flag.
 
 #### Inputs:
@@ -421,7 +422,7 @@ The `updateInterruptFlag()` function updates the value of an interrupt flag.
 
 ---
 
-### turnBy()
+### [turnBy()](#turnBy)
 The `turnBy()` function turns the robot by a specified degree.
 
 #### Inputs:
@@ -432,7 +433,7 @@ The `turnBy()` function turns the robot by a specified degree.
 
 ---
 
-### setMainButtonMode()
+### [setMainButtonMode()](#setMainButtonMode)
 The `setMainButtonMode()` function enables or disables the main button mode.
 
 #### Inputs:
@@ -443,7 +444,7 @@ The `setMainButtonMode()` function enables or disables the main button mode.
 
 ---
 
-### setCliffSensorOn()
+### [setCliffSensorOn()](#setCliffSensorOn)
 The `setCliffSensorOn()` function enables or disables the cliff sensor.
 
 #### Inputs:
@@ -451,6 +452,7 @@ The `setCliffSensorOn()` function enables or disables the cliff sensor.
 
 #### Outputs:
 - None
+
 
 
 
@@ -762,7 +764,7 @@ This variable indicates the status of the "be with me" feature.
 
 
 
-## Data Collection Variables ViewModel
+# Data Collection Variables ViewModel
 
 ### Brief Explanation
 This section contains variables that track the system's current state and user interactions, such as system states, user positions, and interaction flags.
@@ -771,49 +773,49 @@ This section contains variables that track the system's current state and user i
 
 | Variable Name                 | Description                                                          |
 |-------------------------------|----------------------------------------------------------------------|
-| `isAttached`                  | Keeps track of whether the system is attached.                       |
-| `goToLocationState`           | Stores the current state of location navigation.                     |
-| `movementState`               | Stores the current state of movement.                                |
-| `shouldExit`                  | Flag to determine if loops should exit.                              |
-| `speechUpdatedValue`          | Stores the latest speech value.                                      |
-| `userResponse`                | Stores the user's response.                                          |
-| `buffer`                      | Delay in functions inside `RobotController`.                         |
-| `stateMode`                   | Stores the current system state.                                     |
-| `defaultAngle`                | The default angle Temi will go to.                                    |
-| `boundary`                    | Distance Temi can turn +/- the default angle.                        |
-| `userRelativeDirection`       | Direction the user was lost in.                                       |
-| `previousUserAngle`           | Previous angle of the user.                                           |
-| `currentUserAngle`            | Current angle of the user.                                            |
-| `xPosition`                   | X direction position of the user.                                     |
-| `xMotion`                     | X direction motion of the user.                                       |
-| `previousUserDistance`        | Previous distance of the user.                                        |
-| `currentUserDistance`         | Current distance of the user.                                         |
-| `yPosition`                   | Y direction position of the user.                                     |
-| `yMotion`                     | Y direction motion of the user.                                       |
-| `_detectionState`             | Mutable state flow for detection state.                              |
-| `detectionState`              | State flow for detection state.                                       |
-| `interruptFlags`              | Mutable map to hold interrupt flags.                                  |
-| `repeatSpeechFlag`            | Flag to determine if speech should be repeated.                      |
-| `talkingInThreadFlag`         | Flag to determine if talking in a thread.                            |
-| `repeatGoToFlag`              | Flag to determine if 'go to' action should be repeated.              |
-| `interruptTriggerDelay`       | Delay before triggering an interrupt.                                 |
-| `resetTourEarly`              | Flag to reset the tour early.                                         |
-| `preventResetFromIdle`        | Flag to prevent reset from idle state.                                |
-| `triggeredInterrupt`          | Flag to indicate if an interrupt was triggered.                      |
-| `_isListening`                | Mutable state flow to check if Temi is listening.                    |
-| `isListening`                 | State flow to check if Temi is listening.                            |
-| `_isGoing`                    | Mutable state flow to check if Temi is going.                        |
-| `isGoing`                     | State flow to check if Temi is going.                                 |
-| `_isSpeaking`                 | Mutable state flow to check if Temi is speaking.                     |
-| `isSpeaking`                  | State flow to check if Temi is speaking.                              |
-| `responseGPT`                 | Stores the response from GPT.                                         |
-| `errorFlagGPT`                | Flag to indicate if there was an error with GPT.                     |
-| `apiKey`                      | API key for using ChatGPT.                                            |
-| `openAI`                      | Instance of OpenAI with the provided API key.                         |
+| [`isAttached`](#isAttached)                  | Keeps track of whether the system is attached.                       |
+| [`goToLocationState`](#goToLocationState)           | Stores the current state of location navigation.                     |
+| [`movementState`](#movementState)               | Stores the current state of movement.                                |
+| [`shouldExit`](#shouldExit)                  | Flag to determine if loops should exit.                              |
+| [`speechUpdatedValue`](#speechUpdatedValue)          | Stores the latest speech value.                                      |
+| [`userResponse`](#userResponse)                | Stores the user's response.                                          |
+| [`buffer`](#buffer)                      | Delay in functions inside `RobotController`.                         |
+| [`stateMode`](#stateMode)                   | Stores the current system state.                                     |
+| [`defaultAngle`](#defaultAngle)                | The default angle Temi will go to.                                    |
+| [`boundary`](#boundary)                    | Distance Temi can turn +/- the default angle.                        |
+| [`userRelativeDirection`](#userRelativeDirection)       | Direction the user was lost in.                                       |
+| [`previousUserAngle`](#previousUserAngle)           | Previous angle of the user.                                           |
+| [`currentUserAngle`](#currentUserAngle)            | Current angle of the user.                                            |
+| [`xPosition`](#xPosition)                   | X direction position of the user.                                     |
+| [`xMotion`](#xMotion)                     | X direction motion of the user.                                       |
+| [`previousUserDistance`](#previousUserDistance)        | Previous distance of the user.                                        |
+| [`currentUserDistance`](#currentUserDistance)         | Current distance of the user.                                         |
+| [`yPosition`](#yPosition)                   | Y direction position of the user.                                     |
+| [`yMotion`](#yMotion)                     | Y direction motion of the user.                                       |
+| [`_detectionState`](#_detectionState)             | Mutable state flow for detection state.                              |
+| [`detectionState`](#detectionState)              | State flow for detection state.                                       |
+| [`interruptFlags`](#interruptFlags)              | Mutable map to hold interrupt flags.                                  |
+| [`repeatSpeechFlag`](#repeatSpeechFlag)            | Flag to determine if speech should be repeated.                      |
+| [`talkingInThreadFlag`](#talkingInThreadFlag)         | Flag to determine if talking in a thread.                            |
+| [`repeatGoToFlag`](#repeatGoToFlag)              | Flag to determine if 'go to' action should be repeated.              |
+| [`interruptTriggerDelay`](#interruptTriggerDelay)       | Delay before triggering an interrupt.                                 |
+| [`resetTourEarly`](#resetTourEarly)              | Flag to reset the tour early.                                         |
+| [`preventResetFromIdle`](#preventResetFromIdle)        | Flag to prevent reset from idle state.                                |
+| [`triggeredInterrupt`](#triggeredInterrupt)          | Flag to indicate if an interrupt was triggered.                      |
+| [`_isListening`](#_isListening)                | Mutable state flow to check if Temi is listening.                    |
+| [`isListening`](#isListening)                 | State flow to check if Temi is listening.                            |
+| [`_isGoing`](#_isGoing)                    | Mutable state flow to check if Temi is going.                        |
+| [`isGoing`](#isGoing)                     | State flow to check if Temi is going.                                 |
+| [`_isSpeaking`](#_isSpeaking)                 | Mutable state flow to check if Temi is speaking.                     |
+| [`isSpeaking`](#isSpeaking)                  | State flow to check if Temi is speaking.                              |
+| [`responseGPT`](#responseGPT)                 | Stores the response from GPT.                                         |
+| [`errorFlagGPT`](#errorFlagGPT)                | Flag to indicate if there was an error with GPT.                     |
+| [`apiKey`](#apiKey)                      | API key for using ChatGPT.                                            |
+| [`openAI`](#openAI)                      | Instance of OpenAI with the provided API key.                         |
 
 ## Detailed Function Descriptions
 
-### isAttached
+### [isAttached](#isAttached)
 This variable keeps track of whether the system is attached.
 
 #### Inputs:
@@ -824,7 +826,7 @@ This variable keeps track of whether the system is attached.
 
 ---
 
-### goToLocationState
+### [goToLocationState](#goToLocationState)
 This variable stores the current state of location navigation.
 
 #### Inputs:
@@ -835,7 +837,7 @@ This variable stores the current state of location navigation.
 
 ---
 
-### movementState
+### [movementState](#movementState)
 This variable stores the current state of movement.
 
 #### Inputs:
@@ -846,7 +848,7 @@ This variable stores the current state of movement.
 
 ---
 
-### shouldExit
+### [shouldExit](#shouldExit)
 This flag determines if loops should exit.
 
 #### Inputs:
@@ -857,7 +859,7 @@ This flag determines if loops should exit.
 
 ---
 
-### speechUpdatedValue
+### [speechUpdatedValue](#speechUpdatedValue)
 This variable stores the latest speech value.
 
 #### Inputs:
@@ -868,7 +870,7 @@ This variable stores the latest speech value.
 
 ---
 
-### userResponse
+### [userResponse](#userResponse)
 This variable stores the user's response.
 
 #### Inputs:
@@ -879,7 +881,7 @@ This variable stores the user's response.
 
 ---
 
-### buffer
+### [buffer](#buffer)
 This variable adds a delay in functions inside `RobotController`.
 
 #### Inputs:
@@ -890,7 +892,7 @@ This variable adds a delay in functions inside `RobotController`.
 
 ---
 
-### stateMode
+### [stateMode](#stateMode)
 This variable stores the current system state.
 
 #### Inputs:
@@ -901,7 +903,7 @@ This variable stores the current system state.
 
 ---
 
-### defaultAngle
+### [defaultAngle](#defaultAngle)
 This variable defines the default angle Temi will go to.
 
 #### Inputs:
@@ -912,7 +914,7 @@ This variable defines the default angle Temi will go to.
 
 ---
 
-### boundary
+### [boundary](#boundary)
 This variable defines the distance Temi can turn +/- the default angle.
 
 #### Inputs:
@@ -923,7 +925,7 @@ This variable defines the distance Temi can turn +/- the default angle.
 
 ---
 
-### userRelativeDirection
+### [userRelativeDirection](#userRelativeDirection)
 This variable is used for checking the direction the user was lost in.
 
 #### Inputs:
@@ -934,7 +936,7 @@ This variable is used for checking the direction the user was lost in.
 
 ---
 
-### previousUserAngle
+### [previousUserAngle](#previousUserAngle)
 This variable stores the previous angle of the user.
 
 #### Inputs:
@@ -945,7 +947,7 @@ This variable stores the previous angle of the user.
 
 ---
 
-### currentUserAngle
+### [currentUserAngle](#currentUserAngle)
 This variable stores the current angle of the user.
 
 #### Inputs:
@@ -956,7 +958,7 @@ This variable stores the current angle of the user.
 
 ---
 
-### xPosition
+### [xPosition](#xPosition)
 This variable stores the X direction position of the user.
 
 #### Inputs:
@@ -967,7 +969,7 @@ This variable stores the X direction position of the user.
 
 ---
 
-### xMotion
+### [xMotion](#xMotion)
 This variable stores the X direction motion of the user.
 
 #### Inputs:
@@ -978,7 +980,7 @@ This variable stores the X direction motion of the user.
 
 ---
 
-### previousUserDistance
+### [previousUserDistance](#previousUserDistance)
 This variable stores the previous distance of the user.
 
 #### Inputs:
@@ -989,7 +991,7 @@ This variable stores the previous distance of the user.
 
 ---
 
-### currentUserDistance
+### [currentUserDistance](#currentUserDistance)
 This variable stores the current distance of the user.
 
 #### Inputs:
@@ -1000,7 +1002,7 @@ This variable stores the current distance of the user.
 
 ---
 
-### yPosition
+### [yPosition](#yPosition)
 This variable stores the Y direction position of the user.
 
 #### Inputs:
@@ -1011,7 +1013,7 @@ This variable stores the Y direction position of the user.
 
 ---
 
-### yMotion
+### [yMotion](#yMotion)
 This variable stores the Y direction motion of the user.
 
 #### Inputs:
@@ -1022,8 +1024,8 @@ This variable stores the Y direction motion of the user.
 
 ---
 
-### detectionState
-This state flow determines the detection state using Y-position data.
+### [_detectionState](#_detectionState)
+This mutable state flow determines the detection state.
 
 #### Inputs:
 - None
@@ -1033,7 +1035,18 @@ This state flow determines the detection state using Y-position data.
 
 ---
 
-### interruptFlags
+### [detectionState](#detectionState)
+This state flow determines the detection state.
+
+#### Inputs:
+- None
+
+#### Outputs:
+- `StateFlow<YDirection>` - The detection state.
+
+---
+
+### [interruptFlags](#interruptFlags)
 This mutable map holds interrupt flags.
 
 #### Inputs:
@@ -1044,7 +1057,7 @@ This mutable map holds interrupt flags.
 
 ---
 
-### repeatSpeechFlag
+### [repeatSpeechFlag](#repeatSpeechFlag)
 This flag determines if speech should be repeated.
 
 #### Inputs:
@@ -1055,7 +1068,7 @@ This flag determines if speech should be repeated.
 
 ---
 
-### talkingInThreadFlag
+### [talkingInThreadFlag](#talkingInThreadFlag)
 This flag determines if talking in a thread is ongoing.
 
 #### Inputs:
@@ -1066,7 +1079,7 @@ This flag determines if talking in a thread is ongoing.
 
 ---
 
-### repeatGoToFlag
+### [repeatGoToFlag](#repeatGoToFlag)
 This flag determines if 'go to' action should be repeated.
 
 #### Inputs:
@@ -1077,104 +1090,14 @@ This flag determines if 'go to' action should be repeated.
 
 ---
 
-### interruptTriggerDelay
+### [interruptTriggerDelay](#interruptTriggerDelay)
 This variable defines the delay before triggering an interrupt.
 
 #### Inputs:
 - None
 
 #### Outputs:
-- `Int` - The delay value in seconds.
-
----
-
-### resetTourEarly
-This flag resets the tour early.
-
-#### Inputs:
-- None
-
-#### Outputs:
-- `Boolean` - Returns `true` if the tour should be reset early; otherwise, `false`.
-
----
-
-### preventResetFromIdle
-This flag prevents reset from idle state.
-
-#### Inputs:
-- None
-
-#### Outputs:
-- `Boolean` - Returns `true` if reset from idle should be prevented; otherwise, `false`.
-
----
-
-### triggeredInterrupt
-This flag indicates if an interrupt was triggered.
-
-#### Inputs:
-- None
-
-#### Outputs:
-- `Boolean` - Returns `true` if an interrupt was triggered; otherwise, `false`.
-
----
-
-### isListening
-This state flow checks if Temi is listening to the user.
-
-#### Inputs:
-- None
-
-#### Outputs:
-- `StateFlow<Boolean>` - Returns `true` if Temi is listening; otherwise, `false`.
-
----
-
-### isGoing
-This state flow checks if Temi is going.
-
-#### Inputs:
-- None
-
-#### Outputs:
-- `StateFlow<Boolean>` - Returns `true` if Temi is going; otherwise, `false`.
-
----
-
-### isSpeaking
-This state flow checks if Temi is speaking.
-
-#### Inputs:
-- None
-
-#### Outputs:
-- `StateFlow<Boolean>` - Returns `true` if Temi is speaking; otherwise, `false`.
-
----
-
-### responseGPT
-This variable stores the response from GPT.
-
-#### Inputs:
-- None
-
-#### Outputs:
-- `String?` - The response from GPT or `null`.
-
----
-
-### errorFlagGPT
-This flag indicates if there was an error with GPT.
-
-#### Inputs:
-- None
-
-#### Outputs:
-- `Boolean` - Returns `true` if there was an
-
-
+-
 
 
 
