@@ -20,6 +20,7 @@ Setup application
 - [Set up TemiTourv2](TemiTourV2)
 - [Set up Quiz with Temp](Quiz_with_Temp) 
      - [How to add new quizzes into the Quiz Application!](Quiz_Add)
+     - [How to Add Images to Android Studio](Quiz_Images)
 
 Models
 - [AudioPlayer](AudioPlayer)
