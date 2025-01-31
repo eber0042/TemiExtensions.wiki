@@ -48,6 +48,27 @@ The `RobotController` module provides an interface for controlling and interacti
 | `_locationState` | `MutableStateFlow<LocationState>` | Stores location state updates. |
 | `_beWithMeStatus` | `MutableStateFlow<BeWithMeState>` | Tracks "Be With Me" mode state. |
 
+## Enum & Data Class Overview
+
+| Name                           | Type        | Description |
+|--------------------------------|------------|-------------|
+| `TtsStatus`                    | Data Class | Represents the status of a text-to-speech request. |
+| `DetectionStateChangedStatus`   | Enum       | Represents object detection states (e.g., detected, lost, idle). |
+| `DetectionDataChangedStatus`    | Data Class | Stores detection-related data such as angle and distance. |
+| `MovementType`                  | Enum       | Defines movement modes (e.g., joystick control, turning). |
+| `MovementStatus`                | Enum       | Represents different movement states (e.g., start, going, obstacle detected). |
+| `MovementStatusChangedStatus`   | Data Class | Stores the movement type and status. |
+| `Dragged`                       | Data Class | Indicates whether an object has been dragged. |
+| `Lifted`                        | Data Class | Indicates whether an object has been lifted. |
+| `AskResult`                     | Data Class | Stores the result of an inquiry, including an ID based on timestamp. |
+| `Language`                      | Enum       | Lists supported languages with corresponding integer values. |
+| `WakeUp`                        | Data Class | Stores the result of a wake-up event. |
+| `WaveForm`                      | Data Class | Represents waveform data as a byte array. Overrides `equals` and `hashCode`. |
+| `ConversationStatus`            | Data Class | Stores conversation status with a status code and text. |
+| `ConversationAttached`          | Data Class | Indicates whether a conversation module is attached. |
+| `LocationState`                 | Enum       | Represents navigation states (e.g., start, calculating, going, complete). |
+| `BeWithMeState`                 | Enum       | Represents the "Be With Me" behavior states (e.g., tracking, obstacle detected). |
+
 ---
 
 ## Detailed Function Descriptions
