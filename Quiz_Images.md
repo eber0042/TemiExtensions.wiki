@@ -1,5 +1,7 @@
 # How to Add Images to Android Studio
 
+Step gained from: [Android Studio Developing First App](https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app#0)
+
 ## Step 1: Open the Resource Manager
 1. In Android Studio, click **View > Tool Windows > Resource Manager** or click the **Resource Manager** tab next to the **Project** window.
    
