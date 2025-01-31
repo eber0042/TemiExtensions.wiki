@@ -323,9 +323,9 @@ The `containsPhraseInOrder()` function checks for the presence of keyword phrase
 #### Outputs:
 - `Boolean` - Returns `true` if any of the phrases are found in the user's response in order; otherwise, `false`.
 
----
 
-## Actions
+
+# Actions
 
 ### Brief Explanation
 This section contains functions that perform various actions with the Temi robot, such as navigating to a location, controlling movement, and updating interrupt flags.
