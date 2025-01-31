@@ -50,184 +50,274 @@ The `RobotController` module provides an interface for controlling and interacti
 
 ---
 
-## Function Details
-## speak
-**Description:** Makes the robot speak a given text.
+## Detailed Function Descriptions
 
-**Input:**
+### [speak()](#speak)
+
+The `speak()` function makes the robot speak a given text.
+
+#### Inputs:
 - `speech: String` - The text to be spoken.
 - `buffer: Long` - Delay before speaking.
 - `haveFace: Boolean` (default `true`) - Whether to show an animation.
 
-**Output:** None
+#### Outputs:
+- None
 
-## turnBy
-**Description:** Rotates the robot by a specified angle.
+---
 
-**Input:**
+### [turnBy()](#turnBy)
+
+The `turnBy()` function rotates the robot by a specified angle.
+
+#### Inputs:
 - `degree: Int` - Rotation angle.
 - `speed: Float` (default `1f`) - Rotation speed.
 - `buffer: Long` - Delay before executing.
 
-**Output:** None
+#### Outputs:
+- None
 
-## tiltAngle
-**Description:** Adjusts the robot's tilt angle.
+---
 
-**Input:**
+### [tiltAngle()](#tiltAngle)
+
+The `tiltAngle()` function adjusts the robot's tilt angle.
+
+#### Inputs:
 - `degree: Int` - Tilt angle.
 - `speed: Float` (default `1f`) - Speed of tilt.
 - `buffer: Long` - Delay before executing.
 
-**Output:** None
+#### Outputs:
+- None
 
-## listOfLocations
-**Description:** Logs stored locations.
+---
 
-**Input:** None
+### [listOfLocations()](#listOfLocations)
 
-**Output:** Logs the list of locations.
+The `listOfLocations()` function logs stored locations.
 
-## goTo
-**Description:** Moves the robot to a predefined location.
+#### Inputs:
+- None
 
-**Input:**
+#### Outputs:
+- Logs the list of locations.
+
+---
+
+### [goTo()](#goTo)
+
+The `goTo()` function moves the robot to a predefined location.
+
+#### Inputs:
 - `location: String` - Name of the location.
 - `backwards: Boolean` (default `false`) - Whether to move backward.
 
-**Output:** None
+#### Outputs:
+- None
 
-## setGoToSpeed
-**Description:** Sets the robot's movement speed.
+---
 
-**Input:**
+### [setGoToSpeed()](#setGoToSpeed)
+
+The `setGoToSpeed()` function sets the robot's movement speed.
+
+#### Inputs:
 - `speedLevel: SpeedLevel` - Speed setting.
 
-**Output:** None
+#### Outputs:
+- None
 
-## goToPosition
-**Description:** Moves the robot to a specific position.
+---
 
-**Input:**
+### [goToPosition()](#goToPosition)
+
+The `goToPosition()` function moves the robot to a specific position.
+
+#### Inputs:
 - `position: Position` - Target position.
 
-**Output:** None
+#### Outputs:
+- None
 
-## skidJoy
-**Description:** Moves the robot with joystick-style controls.
+---
 
-**Input:**
+### [skidJoy()](#skidJoy)
+
+The `skidJoy()` function moves the robot with joystick-style controls.
+
+#### Inputs:
 - `x: Float` - X-axis speed.
 - `y: Float` - Y-axis speed.
 
-**Output:** None
+#### Outputs:
+- None
 
-## askQuestion
-**Description:** Makes the robot ask a question.
+---
 
-**Input:**
+### [askQuestion()](#askQuestion)
+
+The `askQuestion()` function makes the robot ask a question.
+
+#### Inputs:
 - `question: String` - Question to ask.
 
-**Output:** None
+#### Outputs:
+- None
 
-## wakeUp
-**Description:** Wakes up the robot.
+---
 
-**Input:** None
+### [wakeUp()](#wakeUp)
 
-**Output:** None
+The `wakeUp()` function wakes up the robot.
 
-## finishConversation
-**Description:** Ends the current conversation.
+#### Inputs:
+- None
 
-**Input:** None
+#### Outputs:
+- None
 
-**Output:** None
+---
 
-## getPosition
-**Description:** Retrieves the robot's position.
+### [finishConversation()](#finishConversation)
 
-**Input:** None
+The `finishConversation()` function ends the current conversation.
 
-**Output:** `Position`
+#### Inputs:
+- None
 
-## getMapData
-**Description:** Retrieves the map data.
+#### Outputs:
+- None
 
-**Input:** None
+---
 
-**Output:** `MapDataModel?`
+### [getPosition()](#getPosition)
 
-## detectionMode
-**Description:** Toggles object detection mode.
+The `getPosition()` function retrieves the robot's position.
 
-**Input:**
+#### Inputs:
+- None
+
+#### Outputs:
+- `Position`
+
+---
+
+### [getMapData()](#getMapData)
+
+The `getMapData()` function retrieves the map data.
+
+#### Inputs:
+- None
+
+#### Outputs:
+- `MapDataModel?`
+
+---
+
+### [detectionMode()](#detectionMode)
+
+The `detectionMode()` function toggles object detection mode.
+
+#### Inputs:
 - `detectionOn: Boolean` - Whether detection is enabled.
 
-**Output:** None
+#### Outputs:
+- None
 
-## togglePowerButton
-**Description:** Enables or disables the power button.
+---
 
-**Input:**
+### [togglePowerButton()](#togglePowerButton)
+
+The `togglePowerButton()` function enables or disables the power button.
+
+#### Inputs:
 - `toggleOn: Boolean` - Whether to enable or disable.
 
-**Output:** None
+#### Outputs:
+- None
 
-## getPositionYaw
-**Description:** Retrieves the yaw value of the robot.
+---
 
-**Input:** None
+### [getPositionYaw()](#getPositionYaw)
 
-**Output:** `Float`
+The `getPositionYaw()` function retrieves the yaw value of the robot.
 
-## volumeControl
-**Description:** Adjusts the robot's volume.
+#### Inputs:
+- None
 
-**Input:**
+#### Outputs:
+- `Float`
+
+---
+
+### [volumeControl()](#volumeControl)
+
+The `volumeControl()` function adjusts the robot's volume.
+
+#### Inputs:
 - `volume: Int` - Volume level.
 
-**Output:** None
+#### Outputs:
+- None
 
-## setMainButtonMode
-**Description:** Enables or disables the main button.
+---
 
-**Input:**
+### [setMainButtonMode()](#setMainButtonMode)
+
+The `setMainButtonMode()` function enables or disables the main button.
+
+#### Inputs:
 - `isEnabled: Boolean` - Whether the button is enabled.
 
-**Output:** None
+#### Outputs:
+- None
 
-## setCliffSensorOn
-**Description:** Toggles cliff sensors.
+---
 
-**Input:**
+### [setCliffSensorOn()](#setCliffSensorOn)
+
+The `setCliffSensorOn()` function toggles cliff sensors.
+
+#### Inputs:
 - `sensorOn: Boolean` - Whether sensors are active.
 
-**Output:** None
-
-## stopMovement
-**Description:** Stops all robot movement.
-
-**Input:** None
-
-**Output:** None
+#### Outputs:
+- None
 
 ---
 
-## constrainBeWith
-**Description:** Constrains the "Be With Me" behavior.
+### [stopMovement()](#stopMovement)
 
-**Input:** None
+The `stopMovement()` function stops all robot movement.
 
-**Output:** None
+#### Inputs:
+- None
+
+#### Outputs:
+- None
+
+---
+
+### [constrainBeWith()](#constrainBeWith)
+
+The `constrainBeWith()` function constrains the "Be With Me" behavior.
+
+#### Inputs:
+- None
+
+#### Outputs:
+- None
 
 ---
 
-## getBatteryLevel
-**Description:** Retrieves the battery level.
+### [getBatteryLevel()](#getBatteryLevel)
 
-**Input:** None
+The `getBatteryLevel()` function retrieves the battery level.
 
-**Output:** `Int` - Battery percentage (-1 if unavailable).
+#### Inputs:
+- None
 
----
+#### Outputs:
+- `Int` - Battery percentage (-1 if unavailable).
