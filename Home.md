@@ -13,6 +13,7 @@ For developing purposes, it is highly recommended to use a version 3 Temi and no
 To effectively understand this guide, it is recommended to have some computer literacy skills as well as a basic understanding of code. While a background in coding is not necessary, the more knowledge you have, the better.
 
 When setting up an application it is important to understand up permissions on Temi Robots works. Please go to [here](https://github.com/robotemi/sdk/wiki/permission) to find out more information on how to add permission to an application.
+
 ---
 
 ## Programming Languages and Prerequisites
